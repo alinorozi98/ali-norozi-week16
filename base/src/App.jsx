@@ -2,6 +2,7 @@ import Input from "./main";
 import { useState } from "react";
 import { cities } from "./cities";
 import styles from "./component/app.module.css"
+import SuggestionsList from "./SuggestionsList";
 
 function App() {
  const [ count,setCount]= useState("")
@@ -19,6 +20,7 @@ function App() {
       </div>
       <h1>Input BOX</h1>
       <Input count={count} handleChange={handleChange} hint={hint} />
+      <SuggestionsList count={count}/>
     </div>
   );
 }

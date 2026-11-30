@@ -1,0 +1,94 @@
+.suggest{
+    background-color: rgba(214, 224, 236,0.2);
+    width: 240px;
+    height: 40px;
+    margin: auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 10px;
+    border: 1px solid rgb(164, 183, 238);
+}
+.suggest p{
+    font-size: 0.9rem;
+    color: rgb(73, 76, 76);
+}
+.suggest div{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(73, 76, 76);
+    margin-right: 10px;
+}
+.Success{
+    background-color: rgba(136, 208, 236, 0.2);
+    width: 240px;
+    height: 40px;
+    margin: auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 10px;
+    border: 1px solid rgb(159, 178, 219);
+}
+.Success p{
+    font-size: 0.9rem;
+    color: rgb(10, 70, 201);
+}
+.Success div{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(10, 70, 201);
+    margin-right: 10px;
+}
+.error{
+    background-color: rgba(237, 148, 121, 0.2);
+    width: 240px;
+    height: 60px;
+    margin: auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 10px;
+    border: 1px solid rgb(214, 53, 24);
+}
+.error p{
+    color: brown;
+    font-size: 0.9rem;
+}
+.error div{
+    width: 12px;
+    height: 10px;
+    border-radius:50%;
+    background-color: brown;
+    padding: 1px;
+    margin-right: 10px;
+}
+.Complete{
+    background-color: rgba(51, 232, 148,0.3);
+    width: 240px;
+    height: 40px;
+    margin: auto;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border-radius: 10px;
+    border: 1px solid rgb(7, 105, 15);
+}
+.Complete p{
+    font-size: 0.9rem;
+    color: rgb(3, 72, 6);
+}
+.Complete div{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(7, 101, 15);
+    margin-right: 10px;
+}
+
