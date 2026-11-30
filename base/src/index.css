@@ -5,24 +5,32 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #262626;
+  
 }
-
 .input {
   position: relative;
   width: 250px;
   margin: 20px auto;
 }
-
 .input input {
   width: 100%;
   font-size: 30px;
+  position: relative;
   z-index: 2;
+  background: transparent;
   padding-left: 5px;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif3;
+  border: 1px solid #9BA685;
+  border-radius: 10px;
+  padding: 5px;
+  
 }
-
+.input input:focus{
+  outline: none;
+}
 .input label {
   position: absolute;
   left: 7px;

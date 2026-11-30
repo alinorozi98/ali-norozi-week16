@@ -1,10 +1,13 @@
 /* eslint-disable react/prop-types */
-const Input = ({handleChange, hint}) => {
+const Input = ({handleChange, hint,count}) => {
   return (
     <div className="input">
-      <label htmlFor="input" >
-        {hint}
-      </label>
+      {
+        hint &&
+          <label htmlFor="input">
+            <span>{count}</span>{hint}
+          </label>
+      }
       <input
         type="text"
         id="input"
