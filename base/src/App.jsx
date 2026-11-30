@@ -1,6 +1,8 @@
 import Input from "./main";
 import { useState } from "react";
 import { cities } from "./cities";
+import styles from "./component/app.module.css"
+
 function App() {
  const [ count,setCount]= useState("")
  const hint = count && !cities.includes(count)
@@ -11,8 +13,8 @@ function App() {
 }
 
   return (
-    <div >
-      <div>
+    <div className={styles.contaner}>
+      <div className={styles.poster}>
         <p>City</p>
       </div>
       <h1>Input BOX</h1>
